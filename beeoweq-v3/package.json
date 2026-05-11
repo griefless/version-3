@@ -1,0 +1,17 @@
+{
+  "name": "morambol-boq-price-intelligence",
+  "version": "2.0.0",
+  "description": "Morambol Supplies BOQ Price Intelligence System",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'No build step — static site'",
+    "deploy": "netlify deploy --prod"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}
